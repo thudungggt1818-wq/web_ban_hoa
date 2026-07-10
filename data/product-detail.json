@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "mo_ta_1": "Hoa hồng tươi tuyển chọn mỗi ngày, đa dạng màu sắc, thiết kế tinh tế, giao nhanh trong ngày, gửi trọn yêu thương đến người bạn trân quý.",
+    "mo_ta2": "Hoa hồng tươi khoe sắc rực rỡ, cánh hoa mềm mại, dày dặn. Hương thơm dịu dàng lan tỏa tự nhiên, tạo cảm giác lãng mạn, tinh tế. Mỗi bông được chọn lọc kỹ lưỡng, phù hợp trang trí, làm quà tặng yêu thương cho mọi khoảnh khắc đặc biệt.,",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color":["pink", "red"]
+  }, 
+   {
+    "id": 2,
+    "mo_ta_1": "Hoa hồng cam rực rỡ mang năng lượng tích cực và sự ấm áp, là món quà tuyệt vời thể hiện sự trân trọng và đam mê.",
+    "mo_ta2": "Những bông hồng cam được lựa chọn tỉ mỉ với sắc cam ấm áp độc đáo. Cánh hoa dày, giữ được độ tươi lâu và tỏa hương thơm dịu mát, rất thích hợp tặng bạn bè, đối tác hoặc người thân.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["orange", "peach"]
+  },
+  {
+    "id": 3,
+    "mo_ta_1": "Hoa Tulip tím hoàng gia mang vẻ đẹp quý phái, sang trọng và tượng trưng cho sự gắn kết, lòng thủy chung sâu sắc.",
+    "mo_ta2": "Được nhập khẩu với chất lượng cao nhất, hoa Tulip tím sở hữu phom dáng thanh lịch, cánh hoa mềm mại xếp đều đặn. Sắc tím huyền bí làm tăng thêm sự trang trọng và lãng mạn cho không gian.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["purple"]
+  },
+  {
+    "id": 4,
+    "mo_ta_1": "Biểu tượng kinh điển của tình yêu nồng cháy và mãnh liệt, hoa hồng đỏ luôn là lựa chọn hoàn hảo nhất cho các dịp kỷ niệm.",
+    "mo_ta2": "Những đóa hồng đỏ nhung dày dặn, sắc đỏ thẫm quý phái kết hợp với hương thơm nồng nàn quyến rũ. Mỗi bó hoa là một thông điệp yêu thương sâu sắc gửi đến nửa kia của bạn.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["red"]
+  },
+  {
+    "id": 5,
+    "mo_ta_1": "Hoa Tulip tươi tắn mang phong cách hiện đại, thanh tao, đem lại không khí mùa xuân ngập tràn cho ngôi nhà của bạn.",
+    "mo_ta2": "Cánh hoa tulip mượt mà với nhiều màu sắc lựa chọn, thân cây thẳng đứng kiêu hãnh. Phù hợp đặt trong phòng khách, bàn làm việc hoặc làm quà tặng chúc mừng tinh tế.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["yellow", "white", "pink"]
+  },
+  {
+    "id": 6,
+    "mo_ta_1": "Hoa Lan Hương với vẻ đẹp kiêu sa và hương thơm nồng nàn đặc trưng, mang lại sự may mắn và thịnh vượng.",
+    "mo_ta2": "Các chùm hoa nhỏ xếp khít nhau tạo nên hình dáng độc đáo như một ngọn tháp hoa rực rỡ. Hương thơm quyến rũ lan tỏa xa, thích hợp cho những ai yêu thích không gian ngập tràn mùi hương tự nhiên.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["blue", "purple", "pink", "white"]
+  },
+  {
+    "id": 7,
+    "mo_ta_1": "Hoa Ly mang vẻ đẹp thanh cao, nhã nhặn, tượng trưng cho sự hạnh phúc, hòa thuận và thịnh vượng.",
+    "mo_ta2": "Bông hoa ly nở lớn kiêu hãnh với các cánh hoa dày, mịn. Hương thơm ngào ngạt, độ bền hoa cực cao, là lựa chọn hàng đầu để trưng bày phòng khách trong các dịp lễ Tết, trang trọng.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["yellow", "white", "pink"]
+  },
+  {
+    "id": 8,
+    "mo_ta_1": "Hoa Lan Ý với vẻ đẹp thanh lịch, nhẹ nhàng, không chỉ trang trí không gian sống mà còn có khả năng thanh lọc không khí tuyệt vời.",
+    "mo_ta2": "Sở hữu những chiếc lá xanh mướt quanh năm cùng bông hoa màu trắng muốt hình buồm độc đáo. Loài cây này mang ý nghĩa phong thủy tốt lành, mang lại bình an và tài lộc cho gia chủ.",
+    "size": ["S", "M", "L", "XL", "XXL"],
+    "color": ["white"]
+  }
+]
